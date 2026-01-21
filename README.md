@@ -76,3 +76,8 @@ How to design dashboards for real users
 
 Hafiza Arooj Tariq
 Aspiring Data Analyst | Power BI Learner
+
+<img width="918" height="499" alt="lms power bi" src="https://github.com/user-attachments/assets/263bbaf3-b8dd-439f-a52e-3a88086631e5" />
+
+<img width="918" height="499" alt="image" src="https://github.com/user-attachments/assets/244f874f-0ad7-42fe-ab3c-98f4ef062062" />
+
